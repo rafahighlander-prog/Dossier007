@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier 007 · Escaletas</title>
+<link href="https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--negro:#0d0e10;--acero:#8a939c;--acero-o:#3b4148;--rojo:#a81018;--fondo:#f3f4f5;--texto:#1a1c1f}
+@media (prefers-color-scheme: dark){:root{--fondo:#16181b;--texto:#e6e9ec}}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;background:var(--fondo);color:var(--texto);font-size:18px;line-height:1.5}
+header{background:linear-gradient(180deg,var(--negro),var(--acero-o));color:#fff;text-align:center;padding:2rem 1rem;border-bottom:8px solid var(--rojo)}
+header img{width:130px;height:130px;border-radius:50%;border:3px solid #fff}
+h1,h2{font-family:"Stardos Stencil",Impact,sans-serif}
+main{max-width:900px;margin:0 auto;padding:1rem}
+h2{color:var(--rojo);border-bottom:2px solid var(--acero)}
+.lista{list-style:none;padding:0}
+.lista li{background:rgba(138,147,156,.15);border-left:8px solid var(--rojo);margin:.8rem 0;padding:.8rem 1rem;border-radius:4px}
+.lista a{color:inherit;font-weight:600;text-decoration:none}.lista a:hover{color:var(--rojo)}
+.lista small{display:block;color:var(--acero)}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/logo-dossier007.png" alt="Logo de Dossier 007">
+  <h1>Dossier 007</h1>
+  <p>Escaletas de grabación del podcast</p>
+</header>
+<main>
+  <h2>Episodios</h2>
+  <ul class="lista" id="episodios"><li><small>Aún no hay episodios publicados.</small></li></ul>
+  <h2>Especiales</h2>
+  <ul class="lista" id="especiales">
+    <li><a href="especiales/sir-michael-caine-harry-palmer/">Especial Sir Michael Caine: Harry Palmer, el anti-Bond</a><small>Ipcress, Funeral en Berlín, El cerebro de un billón de dólares, Bullet to Beijing, Midnight in St. Petersburg y El cuarto protocolo</small></li>
+  </ul>
+</main>
+</body>
+</html>
